@@ -10,3 +10,5 @@
 5. **Huge favoritism or a picky/selective person:** *idk what to say about this but yeah*
 
 6. **Superiority Complex or Narcissistic:** *i dont know whats to be proud of this, its really annoying lol*
+
+7. **Mentally Unstable:** *I dont mean this as ableism, i have level 1 autism and ADHD. What i mean is that i do not want to be around volatility, guilt-tripping, or repeated boundary violations. I do not have the emotional bandwidth to caretake someone in crisis, especially in dating, friendships, or when im already burned out. Its okay to be oomf's with me but i dont wanna handle your personal intense distress, or atleast just mind my boundaries.*
