@@ -7,4 +7,6 @@
 
 3. **Rationalizer:** *Referring to those who bring up tons of excuses just to do bad actions freely.*
 
-5. **Huge favoritism or a picky person:** *idk what to say about this but yeah*
+5. **Huge favoritism or a picky/selective person:** *idk what to say about this but yeah*
+
+6. **Superiority Complex or Narcissistic:** *i dont know whats to be proud of this, its really annoying lol*
