@@ -3,7 +3,7 @@
 # DNI
 1. **Basic DNI criteria;** *Pedophilia, racism, homophobia, ETC...*
 
-2. **Cultural Assimilation:** *Liking a country and learning its language and culture is appreciation/acculturation. Cultural assimilation means that a person is obssessing over another culture, that they gradually drop their original language, values, and traditions so they become indistinguishable from the mainstream group. Mostly referring to certain filipinos out there.*
+2. **Cultural Assimilation:** *Liking a country and learning its language and culture is appreciation/acculturation. Cultural assimilation means that a person is obssessing over another culture, that they gradually drop their original language, values, and traditions so they become indistinguishable from the mainstream group. Mostly referring to certain filipinos out there. Why are we glazing china or japan too much? Why we obsessed with wanting to be chinese?😭 *
 
 3. **Rationalizer:** *Referring to those who bring up tons of excuses just to do bad actions freely.*
 
