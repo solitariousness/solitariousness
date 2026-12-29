@@ -1,4 +1,4 @@
-<div align="center">
+t<div align="center">
 
 
   <details>
@@ -49,6 +49,8 @@
   • Im overly talkative when it comes to my native language, & im less talkative in speaking english unless its in whispers only 
 
   • Shout out to my bros, i luvuvuvvvluvv them so mach; @reflectivesea & @Luxur1ousStxr, so if you oomf me up, you can definitely be friens w them. But dont leave me hanging or sumthing..
+
+  • i have inconsistent shading style [light and dark], so please do not accuse me of stealing peoples type of shading 😭🤞 
   
   </details>
 
