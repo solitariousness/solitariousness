@@ -38,9 +38,11 @@
 
   <details>
   <summary>
-    NOTE
+    Note
   </summary>
 
   ## Note
   • Im a minor [16+], i dont really have a preference for ages idk so freely dni me if you feel uncomfortable abt my age
+  
   • I dont really know who i c+h with or atleast aware about their byi, im pretty sure all my friends and main friends arent problematic. So if i c+h someone that isnt in mh following list, please lmk if they're problematic or smth
+  </details>
